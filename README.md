@@ -8,15 +8,15 @@ Made for **GitHub Game Off 2026** (theme: **SHIFT**).
 
 ▶ **Play in the browser:** [https://elfhfl.github.io/shift-two-worlds-chase/](https://elfhfl.github.io/shift-two-worlds-chase/)
 
-![Main menu](screenshots/title.png)
+![Main menu](title.png)
 
 | Mode select | Character select |
 |---|---|
-| ![Mode select](screenshots/menu.png) | ![Character select](screenshots/select.png) |
+| ![Mode select](menu.png) | ![Character select](select.png) |
 
 | World A (you are hunted) | World B (you hunt) |
 |---|---|
-| ![World A](screenshots/world_a.png) | ![World B](screenshots/world_b.png) |
+| ![World A](world_a.png) | ![World B](world_b.png) |
 
 ## How to play
 
